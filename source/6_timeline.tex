@@ -1,0 +1,56 @@
+The research aims proposed in this document are based on a combination of completed, ongoing, and imminent future works. Each aim is expected to result in work that will be published as one or more peer-reviewed manuscripts based on the following timeline:
+
+\definecolor{colorBar}{RGB}{153,204,254}
+\definecolor{colorGroup}{RGB}{51,102,254}
+\definecolor{colorRelation}{RGB}{165,0,33}
+\renewcommand\sfdefault{phv}
+\renewcommand\mddefault{mc}
+\renewcommand\bfdefault{bc}
+\sffamily
+\begin{ganttchart}[
+    y unit chart=0.6cm,
+    canvas/.append style={fill=none, draw=black!5, line width=0.75pt},
+    hgrid style/.style={draw=black!5, line width=1.55pt},
+    vgrid={*1{draw=black!5, line width=0.75pt}},
+    title/.style={draw=none, fill=none},
+    title label font=\footnotesize,
+    title label node/.append style={below=7pt},
+    include title in canvas=false,
+    bar label font=\small\color{black!70},
+    bar/.append style={draw=none, fill=black!63},
+    bar incomplete/.append style={fill=colorBar},
+    bar height=0.25,
+    bar progress label font=\bfseries\footnotesize\color{black!70},
+    milestone label font=\small\color{black!70},
+    milestone height=0.25,
+    milestone/.append style={fill=colorRelation},
+    group incomplete/.append style={fill=colorGroup},
+    group left shift=0,
+    group right shift=0,
+    group height=0.5,
+    group peaks tip position=0,
+    group progress label font=\small,
+    link/.style={-latex, line width=1.5pt, colorRelation},
+    link label font=\bfseries\scriptsize,
+    link label node/.append style={below left=-2pt and 0pt}
+  ]{-1}{13}
+  \gantttitle[title label node/.append style={below left=7pt and -3pt}]{Months:\quad}{1}
+  \gantttitlelist{0,...,13}{1} \\
+  \ganttgroup{Aim 1: Short Title}{-1}{2} \\ % AIM 1 TASKS
+  \ganttbar[name=aim1a, progress=100]{Already-completed task}{-1}{0} \\
+  \ganttbar[name=aim1b, progress=100]{Another already-done task}{-1}{1} \\
+  \ganttmilestone{\textbf{Manuscript 1:} Short Name}{2} \ganttnewline [grid]
+  \ganttgroup{Aim 2: Another Short Title}{-1}{8} \\ % AIM 2 TASKS
+  \ganttmilestone{\textbf{Manuscript 2:} Another Name}{0} \ganttnewline 
+  \ganttbar[progress=90, name=aim2b]{Nearly complete task}{-1}{2} \\
+  \ganttbar[progress=20, name=aim2c]{Task in progress}{-1}{6} \\
+  \ganttbar[progress=0, name=aim2d]{Task not yet started}{1}{8} \\
+  \ganttmilestone{\textbf{Manuscript 3:} Third Name}{8} \ganttnewline 
+  [grid]
+  \ganttgroup{Aim 3: One More Short Title}{-1}{10} \\ % AIM 3 TASKS
+  \ganttbar[progress=15, name=aim3a]{Some task}{-1}{6} \\
+  \ganttbar[progress=5, name=aim3b]{Another task}{0}{10} \\
+  \ganttmilestone{\textbf{Manuscript 4:} Fourth Name}{10} \ganttnewline 
+  [grid]
+  \ganttgroup{Dissertation Preparation}{3}{13}
+\end{ganttchart}

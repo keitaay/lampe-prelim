@@ -1,0 +1,45 @@
+\input{frontmatter/preamble} % Load preamble with packages and custom commands
+
+% Specify custom hyphenation points or words that shouldn't be hyphenated
+\hyphenation{matlab iso-tro-pic dopio elasto-gra-phy paren-chyma} 
+
+% Define your specific aims as variables for easy reuse
+\begin{document}
+\input{source/0_aims}
+
+% Specific aims: no more than 1 page, ends in a list of aims
+\section*{Specific Aims}
+\input{source/1_narrative}
+\\\hfill\\\noindent\textbf{Aim 1: \aim1}
+\\\hfill\\\noindent\textbf{Aim 2: \aim2}
+\\\hfill\\\noindent\textbf{Aim 3: \aim3}
+
+% Significance + Innovations should take up 2 pages total
+\section*{A. Significance}
+\input{source/2_significance}
+\section*{B. Innovation}
+\input{source/3_innovation}
+
+% The approach should take up no more than 6 pages
+\section*{C. Approach}
+\subsection*{Background.}
+\input{source/4a_background}
+\subsection*{Preliminary Data.}
+\input{source/4b_previousData}
+\subsection*{Aim 1. \aim1}
+\input{source/4c_aim1}
+\subsection*{Aim 2. \aim2}
+\input{source/4d_aim2}
+\subsection*{Aim 3. \aim3}
+\input{source/4e_aim3}
+
+%\section*{Conclusions and Future Directions}
+%\input{source/5_conclusion}
+\section*{Timeline}
+\input{source/6_timeline}
+
+% References
+\newpage
+\bibliography{references}
+\bibliographystyle{frontmatter/nihunsrt}
+\end{document}
